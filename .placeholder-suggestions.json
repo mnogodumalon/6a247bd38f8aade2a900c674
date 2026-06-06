@@ -1,0 +1,16 @@
+{
+  "FragenDialog.tsx": {
+    "titel": "z. B. Welche Farbe bevorzugst du?",
+    "fragetyp": "Wähle einen Fragetyp",
+    "aktiv": "",
+    "session": "z. B. Jahrestagung 2026",
+    "option_text": "z. B. Rot, Blau, Grün"
+  },
+  "AntwortenDialog.tsx": {
+    "frage_id": "Welche Frage beantworten?",
+    "auswahl": "Wähle eine oder mehrere Optionen",
+    "ja_nein": "Antwort wählen",
+    "freitext": "Deine Meinung, Gedanken, Kommentar...",
+    "eingabe_zeitpunkt": "Wann wurde die Antwort gegeben?"
+  }
+}

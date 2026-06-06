@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Fragen": {
+      "placeholders_set": 5,
+      "defaults_keys": ["aktiv", "fragetyp"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten für Abstimmungsfragen. Keine numerischen Felder, keine Preisbeziehungen, keine Datums-Paare. Der einzige Boolean (aktiv) und der Fragetyp erhalten sinnvolle Defaults für schnelleres Anlegen."
+    },
+    "Antworten": {
+      "placeholders_set": 5,
+      "defaults_keys": ["eingabe_zeitpunkt", "ja_nein"],
+      "computed_keys": [],
+      "reason": "Erfassungs-Entität für Nutzer-Abstimmungen. Felder sind Referenzen (applookup/multipleapplookup), Antwort-Text oder Timestamp. Keine numerischen Berechnungen, keine Preislogik. Der Erfassungs-Zeitpunkt wird automatisch auf jetzt gesetzt; ja_nein bekommt neutralen Default (Nein)."
+    }
+  }
+}
